@@ -1871,7 +1871,7 @@
                 <div class="flex-1 flex flex-col justify-center max-w-3xl mx-auto w-full py-6">
                     <div class="flex items-center justify-between mb-6">
                         <button onclick="goToView('topic_select')" class="px-4 py-2 bg-white border border-slate-200 rounded-xl text-slate-600 hover:bg-slate-50 font-medium text-sm flex items-center gap-2">
-                            <i class="fa-solid fa-arrow-left"></i> Pilih Topik
+                            <i class="fa-solid fa-arrow-left"></i> Choose a Topic
                         </button>
                         <h2 class="text-xl font-extrabold text-slate-800">Choose a Difficulty Level</h2>
                         <div></div>
@@ -1996,7 +1996,7 @@
 
                             <!-- Question Text -->
                             <h3 id="question-text" class="text-lg md:text-xl font-bold text-slate-800 mb-6 leading-relaxed">
-                                Memuatkan soalan...
+                                Loading questions…
                             </h3>
 
                             <!-- Interactive Options / Input Area -->
@@ -2053,7 +2053,7 @@
                         <!-- Action Buttons -->
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
                             <button onclick="goToView('topic_select')" class="py-3 bg-indigo-600 hover:bg-indigo-700 text-white font-bold rounded-xl shadow-md transition text-sm">
-                                Pilih Topik Lain
+                                Choose Another Topic
                             </button>
                             <button onclick="goToMenu()" class="py-3 bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold rounded-xl transition text-sm">
                                 Main Menu
@@ -2196,7 +2196,7 @@
                         </div>
                         <div>
                             <h3 class="text-xl font-bold text-slate-800">${user.fullname || user.username}</h3>
-                            <p class="text-xs text-slate-400 mt-0.5">Nama Pengguna: @${user.username}</p>
+                            <p class="text-xs text-slate-400 mt-0.5">Username: @${user.username}</p>
                             <span class="inline-block mt-2 bg-indigo-50 text-indigo-700 text-xs font-bold px-2.5 py-1 rounded-full">
                                 Total Marks: ${user.totalScore || 0}
                             </span>

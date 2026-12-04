@@ -215,7 +215,7 @@
                     </div>
                 </div>
                 <button type="submit" class="w-full py-4 btn-3d-orange text-white rounded-2xl font-bold text-lg tracking-wide transition transform active:scale-95 mt-4">
-                    MASUK KANAK-KANAK <i class="fa-solid fa-arrow-right ml-2"></i>
+                    PUPIL LOGIN <i class="fa-solid fa-arrow-right ml-2"></i>
                 </button>
             </form>
 
@@ -268,7 +268,7 @@
                         Hai, <span id="dash-user-name" class="text-yellow-300">Pupil</span>! 👋
                     </h2>
                     <p class="text-emerald-50 max-w-lg text-base sm:text-lg font-bold leading-relaxed">
-                        Terokai dunia Panjang, Jisim & Isipadu Cecair bersama permainan EDU KIDZ yang menyeronokkan! 🚀
+                        Explore length, mass and volume of liquid with EDU KIDZ! 🚀
                     </p>
                 </div>
                 <div class="z-10 flex flex-col sm:flex-row gap-3">
@@ -411,7 +411,7 @@
                     <p class="text-xs sm:text-sm text-slate-500">Choose one of seven KSSR Year 1 topics.</p>
                 </div>
                 <button onclick="showScreen('dashboard-screen')" class="px-4 py-2 bg-slate-200 text-slate-700 font-bold rounded-xl text-sm hover:bg-slate-300 transition">
-                    <i class="fa-solid fa-arrow-left mr-1"></i> Kembali
+                    <i class="fa-solid fa-arrow-left mr-1"></i> Back
                 </button>
             </div>
 
@@ -542,7 +542,7 @@
                 <div class="text-center">
                     <span id="game-cog-level" class="text-xs font-bold text-slate-400 uppercase tracking-widest block mb-1">LEVEL: RECALL</span>
                     <h3 id="game-question-text" class="text-xl sm:text-2xl font-extrabold text-slate-800 leading-snug">
-                        Soalan akan dipaparkan di sini...
+                        The question will appear here…
                     </h3>
                 </div>
 
@@ -572,7 +572,7 @@
                     </div>
                     <div class="pt-2 border-t border-slate-100">
                         <button onclick="nextQuestion()" class="w-full py-4 btn-3d-orange text-white font-extrabold rounded-2xl text-lg tracking-wide transition transform active:scale-95 flex items-center justify-center shadow-lg">
-                            TERUSKAN <i class="fa-solid fa-arrow-right ml-2 text-xl"></i>
+                            CONTINUE <i class="fa-solid fa-arrow-right ml-2 text-xl"></i>
                         </button>
                     </div>
                 </div>
@@ -634,7 +634,7 @@
                     <p class="text-xs sm:text-sm text-slate-500">Your progress in KSSR Year 1 topics</p>
                 </div>
                 <button onclick="showScreen('dashboard-screen')" class="px-4 py-2 bg-slate-200 text-slate-700 font-bold rounded-xl text-sm">
-                    <i class="fa-solid fa-arrow-left mr-1"></i> Kembali
+                    <i class="fa-solid fa-arrow-left mr-1"></i> Back
                 </button>
             </div>
 
@@ -663,7 +663,7 @@
                     <p class="text-xs sm:text-sm text-slate-500">Highest scores on this device</p>
                 </div>
                 <button onclick="showScreen('dashboard-screen')" class="px-4 py-2 bg-slate-200 text-slate-700 font-bold rounded-xl text-sm">
-                    <i class="fa-solid fa-arrow-left mr-1"></i> Kembali
+                    <i class="fa-solid fa-arrow-left mr-1"></i> Back
                 </button>
             </div>
 
@@ -715,7 +715,7 @@
                     <p class="text-xs sm:text-sm text-slate-500">Your completed games</p>
                 </div>
                 <button onclick="showScreen('dashboard-screen')" class="px-4 py-2 bg-slate-200 text-slate-700 font-bold rounded-xl text-sm">
-                    <i class="fa-solid fa-arrow-left mr-1"></i> Kembali
+                    <i class="fa-solid fa-arrow-left mr-1"></i> Back
                 </button>
             </div>
 
@@ -1592,7 +1592,7 @@
         }
 
         function confirmExitGame() {
-            if (confirm("Adakah anda pasti mahu keluar dari permainan ini? Rekod sesi ini tidak akan disimpan.")) {
+            if (confirm("Leave this game? Your results for this session will be lost.")) {
                 clearInterval(gameState.timerInterval);
                 showScreen('categories-screen');
             }

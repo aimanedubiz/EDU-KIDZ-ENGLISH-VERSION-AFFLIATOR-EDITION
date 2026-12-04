@@ -73,7 +73,7 @@
                     <span id="current-username-display" class="font-bold text-sm text-blue-700">Player</span>
                 </div>
                 <button onclick="logoutUser()" class="bg-rose-100 hover:bg-rose-200 text-rose-600 px-3 py-1.5 rounded-xl text-xs font-bold transition shadow-sm">
-                    🚪 Keluar
+                    🚪 Log Out
                 </button>
             </div>
         </header>
@@ -85,7 +85,7 @@
 
         <!-- Footer -->
         <footer class="text-center py-4 text-xs text-slate-500 font-medium mt-auto">
-            🇲🇾 Selaras dengan KSPK & KPM Kurikulum Standard Sekolah Rendah Matematik Tahun 2
+            🇲🇾 Aligned with the Year 2 KSSR Mathematics curriculum
         </footer>
     </div>
 
@@ -620,14 +620,14 @@
                     <form onsubmit="handleLogin(event)" class="space-y-4">
                         <div>
                             <label class="block text-xs font-bold text-slate-600 mb-1">Username</label>
-                            <input type="text" id="login-username" required class="w-full px-4 py-3 rounded-2xl border border-slate-200 focus:ring-2 focus:ring-amber-500 focus:outline-none text-sm font-medium" placeholder="Nama pengguna anda">
+                            <input type="text" id="login-username" required class="w-full px-4 py-3 rounded-2xl border border-slate-200 focus:ring-2 focus:ring-amber-500 focus:outline-none text-sm font-medium" placeholder="Your username">
                         </div>
                         <div>
                             <label class="block text-xs font-bold text-slate-600 mb-1">Password</label>
                             <input type="password" id="login-password" required class="w-full px-4 py-3 rounded-2xl border border-slate-200 focus:ring-2 focus:ring-amber-500 focus:outline-none text-sm font-medium" placeholder="Kata laluan">
                         </div>
                         <button type="submit" class="w-full bg-amber-500 hover:bg-amber-600 text-white font-bold py-3.5 rounded-2xl shadow-lg transition transform hover:scale-105">
-                            🚀 Log Masuk
+                            🚀 Log In
                         </button>
                     </form>
                     <div class="text-center mt-6 flex justify-between items-center text-xs">
@@ -635,7 +635,7 @@
                             Create an account?
                         </button>
                         <button onclick="appState.navigateTo('home')" class="text-slate-500 hover:text-slate-700 font-bold">
-                            ⬅️ Menu Utama
+                            ⬅️ Main Menu
                         </button>
                     </div>
                 </div>
@@ -711,7 +711,7 @@
                             <span>🏆 View Leaderboard</span>
                         </button>
                         <button onclick="appState.navigateTo('home')" class="bg-slate-200 hover:bg-slate-300 text-slate-700 px-4 py-2 rounded-xl text-xs font-bold transition">
-                            ⬅️ Menu Utama
+                            ⬅️ Main Menu
                         </button>
                     </div>
                 </div>
@@ -857,7 +857,7 @@
                 <div class="max-w-2xl mx-auto bg-white/95 backdrop-blur-md rounded-3xl p-6 sm:p-8 shadow-2xl border border-white">
                     <div class="flex justify-between items-center mb-6">
                         <span class="bg-blue-100 text-blue-700 font-bold text-xs px-3 py-1 rounded-full">
-                            📝 SOALAN: ${appState.currentQuestionIndex + 1} / 20
+                            📝 QUESTION: ${appState.currentQuestionIndex + 1} / 20
                         </span>
                         <div class="flex items-center space-x-3">
                             <span class="bg-amber-100 text-amber-700 font-bold text-xs px-3 py-1 rounded-full">
@@ -891,7 +891,7 @@
 
                     <div class="text-center">
                         <button onclick="appState.navigateTo('category_select')" class="text-slate-400 hover:text-rose-500 font-bold text-xs">
-                            ❌ Tamatkan Sesi Permainan
+                            ❌ End Quiz
                         </button>
                     </div>
                 </div>
@@ -1134,7 +1134,7 @@
 
                     <div class="text-center">
                         <button onclick="appState.navigateTo('home')" class="bg-slate-200 hover:bg-slate-300 text-slate-700 px-5 py-2.5 rounded-2xl text-xs font-bold transition">
-                            ⬅️ Menu Utama
+                            ⬅️ Main Menu
                         </button>
                     </div>
                 </div>

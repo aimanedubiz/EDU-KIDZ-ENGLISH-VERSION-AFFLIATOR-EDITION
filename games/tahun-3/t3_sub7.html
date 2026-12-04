@@ -2354,7 +2354,7 @@
                 badgeText = "🏆 CEMERLANG!";
                 badgeColor = "text-amber-600 bg-amber-50 border-amber-200";
             } else if (percentage >= 50) {
-                badgeText = "👏 BAGUS! TERUSKAN BERLATIH!";
+                badgeText = "👏 BAGUS! CONTINUE BERLATIH!";
                 badgeColor = "text-cyan-600 bg-cyan-50 border-cyan-200";
             }
 
@@ -2380,10 +2380,10 @@
 
                 <div class="space-y-3">
                     <button onclick="appState.startQuiz(appState.selectedCategory, appState.selectedDifficulty, appState.selectedTimerSeconds)" class="w-full py-3.5 bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-600 hover:to-blue-700 text-white font-bold rounded-xl shadow-lg transition">
-                        🔄 MAIN SEMULA
+                        🔄 PLAY AGAIN
                     </button>
                     <button onclick="appState.navigate('category')" class="w-full py-3 bg-white hover:bg-slate-50 text-slate-700 font-bold rounded-xl border border-slate-200 transition">
-                        📚 PILIH TOPIK LAIN
+                        📚 CHOOSE ANOTHER TOPIC
                     </button>
                     <div class="grid grid-cols-2 gap-3">
                         <button onclick="appState.navigate('progress')" class="py-2.5 bg-emerald-50 text-emerald-700 hover:bg-emerald-100 font-bold rounded-xl text-xs border border-emerald-200">
